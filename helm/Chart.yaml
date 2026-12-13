@@ -1,0 +1,6 @@
+apiVersion: v2
+name: forgejo-describer
+description: CronJob that generates concise descriptions and topics for Forgejo repositories using an LLM
+type: application
+version: 0.1.0
+appVersion: "0.1.0"

@@ -1,0 +1,28 @@
+[tool.bumpversion]
+current_version = "0.1.0"
+commit = true
+message = "chore: bump version {current_version} → {new_version}"
+tag = true
+tag_name = "v{new_version}"
+
+[[tool.bumpversion.files]]
+filename = "Cargo.toml"
+search = 'version = "{current_version}"'
+replace = 'version = "{new_version}"'
+
+[[tool.bumpversion.files]]
+filename = "Cargo.lock"
+search = """name = "forgejo-describer"
+version = "{current_version}\""""
+replace = """name = "forgejo-describer"
+version = "{new_version}\""""
+
+[[tool.bumpversion.files]]
+filename = "helm/Chart.yaml"
+search = 'appVersion: "{current_version}"'
+replace = 'appVersion: "{new_version}"'
+
+[[tool.bumpversion.files]]
+filename = "helm/Chart.yaml"
+search = 'version: {current_version}'
+replace = 'version: {new_version}'
